@@ -13,8 +13,9 @@ third_party {
   }
   homepage: "https://7-zip.org/"
   identifier {
-    type: "Archive"
-    value: "https://github.com/ip7z/7zip/archive/25.01.tar.gz"
-    version: "25.01"
+    type: "Git"
+    value: "https://github.com/ip7z/7zip.git"
+    version: "5e96a8279489832924056b1fa82f29d5837c9469"
+    closest_version: "25.01"
   }
 }
